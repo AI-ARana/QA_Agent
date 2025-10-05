@@ -1,0 +1,2 @@
+Test_ID,Requirement_ID,Requirement,Generated_Case
+TC_681A84,REQ_1,"When the user clicks ‘Reset Password’, the system should send a verification OTP to the registered email.",","
